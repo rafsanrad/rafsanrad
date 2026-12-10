@@ -143,6 +143,25 @@ database-driven backend systems.
   <img src="https://skillicons.dev/icons?i=vercel,netlify" />
 </p>
 
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="./assets/github-stats.svg" alt="GitHub Statistics" width="49%" />
+  <img src="./assets/top-languages.svg" alt="Most Used Languages" width="49%" />
+</p>
+
+<!-- ==================== CONTRIBUTION STREAK ==================== -->
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rafsanrad&theme=transparent&background=002147&border=7c9ed9&ring=7c9ed9&fire=7c9ed9&currStreakNum=fffdf2&sideNums=fffdf2&currStreakLabel=7c9ed9&sideLabels=7c9ed9&dates=fffdf2" alt="GitHub Contribution Streak" width="70%" />
+</p>
+
 <!-- ==================== CONTRIBUTION ANIMATION ==================== -->
 
 ---
