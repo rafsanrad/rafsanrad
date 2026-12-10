@@ -143,10 +143,6 @@ database-driven backend systems.
   <img src="https://skillicons.dev/icons?i=vercel,netlify" />
 </p>
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
----
-
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
@@ -155,7 +151,6 @@ database-driven backend systems.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="./assets/github-stats.svg" width="48%" alt="GitHub Statistics" />
   <img src="./assets/top-languages.svg" width="48%" alt="Most Used Languages" />
 </p>
 
