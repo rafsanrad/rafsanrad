@@ -147,11 +147,16 @@ database-driven backend systems.
 
 ---
 
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="./assets/github-stats.svg" alt="GitHub Statistics" width="49%" />
-  <img src="./assets/top-languages.svg" alt="Most Used Languages" width="49%" />
+  <img src="./assets/github-stats.svg" width="48%" alt="GitHub Statistics" />
+  <img src="./assets/top-languages.svg" width="48%" alt="Most Used Languages" />
 </p>
 
 <!-- ==================== CONTRIBUTION STREAK ==================== -->

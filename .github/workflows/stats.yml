@@ -19,26 +19,28 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Create Assets Directory
         run: mkdir -p assets
 
       - name: Generate GitHub Stats
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=rafsanrad&show_icons=true&hide_rank=true&commits_year=2026&bg_color=002147&title_color=7c9ed9&text_color=fffdf2&icon_color=7c9ed9&border_color=7c9ed9
+          options: "username=rafsanrad&show_icons=true&hide_rank=true&bg_color=002147&title_color=7c9ed9&text_color=fffdf2&icon_color=7c9ed9&border_color=7c9ed9"
           path: assets/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate Top Languages
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=rafsanrad&layout=compact&langs_count=8&bg_color=002147&title_color=7c9ed9&text_color=fffdf2&border_color=7c9ed9
+          options: "username=rafsanrad&layout=compact&langs_count=8&bg_color=002147&title_color=7c9ed9&text_color=fffdf2&border_color=7c9ed9"
           path: assets/top-languages.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Commit Statistics
         run: |
