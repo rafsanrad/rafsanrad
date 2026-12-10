@@ -29,6 +29,27 @@ database-driven backend systems.
 -  Focused on writing clean, maintainable, and efficient code.
 -  Reach me at **rafsanjahink@gmail.com**.
 
+<!-- ==================== SOCIAL LINKS ==================== -->
+
+---
+
+<!-- ==================== SOCIAL LINKS ==================== -->
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rafsan-rad-6b8713228/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://github.com/rafsanrad"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /></a>
+  &nbsp;
+  <a href="https://rafsanrad-portfolio.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="mailto:rafsanjahink@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" alt="Email" /></a>
+  &nbsp;
+  
+
 <!-- ==================== TECH STACK ==================== -->
 
 ---
@@ -121,3 +142,42 @@ database-driven backend systems.
 <p>
   <img src="https://skillicons.dev/icons?i=vercel,netlify" />
 </p>
+
+<!-- ==================== CONTRIBUTION ANIMATION ==================== -->
+
+---
+
+## 🐍 GitHub Contribution Activity
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/rafsanrad/rafsanrad/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/rafsanrad/rafsanrad/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/rafsanrad/rafsanrad/output/github-snake.svg"
+      width="100%"
+    />
+  </picture>
+</p>
+<!-- ==================== FOOTER ==================== -->
+
+---
+
+<p align="center">
+  <b>Open to Full-Stack Developer Opportunities & Collaborations</b>
+</p>
+
+<p align="center">
+  Thank you for visiting my GitHub profile!
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=002147&height=100&section=footer" width="100%" />
+
+
